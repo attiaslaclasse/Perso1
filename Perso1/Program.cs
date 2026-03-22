@@ -68,7 +68,7 @@ namespace Perso1
             float total = totalNotes(nbrNotes);          
             //Calcul et affichage de la moyenne
             Console.WriteLine("La moyenne générale est de " + total / nbrNotes + "/20.");
-            Console.ReadLine();
+        
         }
     }
 
